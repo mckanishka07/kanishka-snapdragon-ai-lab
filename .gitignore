@@ -1,0 +1,8 @@
+# Common local and secret files
+.env
+*.secret
+secrets/
+# Windows
+Thumbs.db
+# VS Code local workspace settings
+.vscode/
